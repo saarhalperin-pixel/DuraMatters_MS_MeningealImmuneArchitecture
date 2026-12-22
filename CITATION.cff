@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Dura Matters: scripts and source data"
+message: "Please cite the associated Dura Matters manuscript."
+type: software
+authors:
+  - family-names: "Halperin"
+    given-names: "Tom S."
+  - family-names: "Witte"
+    given-names: "Maarten E."
+  - family-names: "'t Hart"
+    given-names: "Bert A."
+  - family-names: "Le"
+    given-names: "Thanh-Nam"
+  - family-names: "Villa"
+    given-names: "Matilde"
+  - family-names: "Bergamaschi"
+    given-names: "Giulia"
+  - family-names: "Schenk"
+    given-names: "Geert J."
+  - family-names: "de Vries"
+    given-names: "Helga E."
+  - family-names: "Rodriguez-Mogeda"
+    given-names: "Carla"
+version: 1.0.5
+license: "CC-BY-4.0"
+repository-code: "https://github.com/saarhalperin-pixel/DuraMatters_MS_MeningealImmuneArchitecture"

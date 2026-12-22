@@ -1,0 +1,7 @@
+Run `python3 calculate_cluster_counts.py --output counts.csv` from this directory. Use `--input` and `--settings` to analyze your own coordinates with the same column names. The script replays the positive-cell counts for Supplementary Fig. S5e–g using the supplied local coordinates in micrometers. It calculates results for 20, 75 and 150 µm radii, a core minimum of 10 cells including the query cell, and a retained cluster minimum of 15 cells. The input contains marker, within-field cell number and local coordinates. The replay starts from saved positive calls and covers the displayed cluster and assignment counts.
+
+The same command also calculates the six S5d comparisons at 75 µm with a core minimum of 10 and at 150 µm with a core minimum of 5. These presets do not apply the extra 15-cell retained-cluster filter used for panels e–g.
+
+`display_coordinates.csv` contains the cell positions underlying the published maps. Coordinates are relative to each field in micrometers. Negative detections provide context for S5e–g. Positive rows also carry the saved S5d cluster assignments for the two presets, with -1 denoting noise. Quality-excluded detections are omitted. The positive-coordinate sets in the replay and display tables match to eight decimal places for all three markers.
+
+`retained_membership.csv` stores the retained cluster per point and radius. A blank cluster means the positive call is outside a retained cluster.

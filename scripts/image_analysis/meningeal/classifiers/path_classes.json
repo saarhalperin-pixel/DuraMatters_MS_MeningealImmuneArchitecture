@@ -1,0 +1,20 @@
+{
+  "pathClasses": [
+    {
+      "name": "Ignore*",
+      "color": -4934476
+    },
+    {
+      "name": "tissue",
+      "color": -1765456
+    },
+    {
+      "name": "positive",
+      "color": -16711936
+    },
+    {
+      "name": "negative",
+      "color": -16711681
+    }
+  ]
+}

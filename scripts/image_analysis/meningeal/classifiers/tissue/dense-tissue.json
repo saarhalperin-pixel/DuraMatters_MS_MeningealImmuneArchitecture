@@ -1,0 +1,95 @@
+{
+  "pixel_classifier_type": "OpenCVPixelClassifier",
+  "metadata": {
+    "inputPadding": 0,
+    "inputResolution": {
+      "pixelWidth": {
+        "value": 2.19,
+        "unit": "µm"
+      },
+      "pixelHeight": {
+        "value": 2.19,
+        "unit": "µm"
+      },
+      "zSpacing": {
+        "value": 1.0,
+        "unit": "z-slice"
+      },
+      "timeUnit": "SECONDS",
+      "timepoints": []
+    },
+    "inputWidth": 512,
+    "inputHeight": 512,
+    "inputNumChannels": 3,
+    "outputType": "CLASSIFICATION",
+    "outputChannels": [],
+    "classificationLabels": {
+      "0": {
+        "name": "Ignore*",
+        "color": [
+          180,
+          180,
+          180
+        ]
+      },
+      "1": {
+        "name": "tissue",
+        "color": [
+          229,
+          15,
+          176
+        ]
+      }
+    }
+  },
+  "op": {
+    "type": "data.op.channels",
+    "colorTransforms": [
+      {
+        "stains": {
+          "name": "H-DAB estimated-2",
+          "stain1": {
+            "r": 0.6485570163955663,
+            "g": 0.7350005165832391,
+            "b": 0.19785862909272514,
+            "name": "Hematoxylin",
+            "isResidual": false
+          },
+          "stain2": {
+            "r": 0.19592026986248512,
+            "g": 0.5337829615311306,
+            "b": 0.8226123010483533,
+            "name": "DAB",
+            "isResidual": false
+          },
+          "stain3": {
+            "r": 0.682444049845807,
+            "g": -0.6766174564938368,
+            "b": 0.2765120908710227,
+            "name": "Residual",
+            "isResidual": true
+          },
+          "maxRed": 236.0,
+          "maxGreen": 235.0,
+          "maxBlue": 236.0
+        },
+        "stainNumber": 2
+      }
+    ],
+    "op": {
+      "type": "op.core.sequential",
+      "ops": [
+        {
+          "type": "op.filters.morph-close",
+          "radius": 1
+        },
+        {
+          "type": "op.threshold.constant",
+          "thresholds": [
+            0.0
+          ]
+        }
+      ]
+    }
+  }
+}

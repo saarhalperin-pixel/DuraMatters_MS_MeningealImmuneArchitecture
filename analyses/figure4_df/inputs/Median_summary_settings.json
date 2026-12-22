@@ -1,0 +1,42 @@
+[
+  {
+    "marker": "CD31",
+    "endpoint": "total_profile_density",
+    "group": "non-MS"
+  },
+  {
+    "marker": "CD31",
+    "endpoint": "total_profile_density",
+    "group": "MS"
+  },
+  {
+    "marker": "CD31",
+    "endpoint": "profile_area_percent",
+    "group": "non-MS"
+  },
+  {
+    "marker": "CD31",
+    "endpoint": "profile_area_percent",
+    "group": "MS"
+  },
+  {
+    "marker": "PDPN",
+    "endpoint": "total_profile_density",
+    "group": "non-MS"
+  },
+  {
+    "marker": "PDPN",
+    "endpoint": "total_profile_density",
+    "group": "MS"
+  },
+  {
+    "marker": "PDPN",
+    "endpoint": "profile_area_percent",
+    "group": "non-MS"
+  },
+  {
+    "marker": "PDPN",
+    "endpoint": "profile_area_percent",
+    "group": "MS"
+  }
+]

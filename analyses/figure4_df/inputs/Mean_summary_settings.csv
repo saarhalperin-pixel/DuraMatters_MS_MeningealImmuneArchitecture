@@ -1,0 +1,9 @@
+marker,endpoint,group
+CD31,Profile density,non-MS
+CD31,Profile density,MS
+CD31,Positive tissue area,non-MS
+CD31,Positive tissue area,MS
+PDPN,Profile density,non-MS
+PDPN,Profile density,MS
+PDPN,Positive tissue area,non-MS
+PDPN,Positive tissue area,MS

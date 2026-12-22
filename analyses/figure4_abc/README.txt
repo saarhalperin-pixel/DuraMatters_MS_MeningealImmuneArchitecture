@@ -1,0 +1,3 @@
+Figure 4a-c numerical analysis
+
+Run python analyze_aggregate_morphology.py --output results. Use --inputs to select a folder containing your own tables with the supplied column names. Install requirements.txt first. The script calculates aggregate size, trail-like aggregate density and trail length from cluster measurements and image metadata. It includes both DBSCAN settings and length thresholds of 80, 120 and 150 micrometers; 120 micrometers is the main analysis. Cluster identifiers are qualified by image and marker. Outputs include panel-specific donor summaries and statistical results. Cell detection and DBSCAN are upstream steps and are not rerun here.
